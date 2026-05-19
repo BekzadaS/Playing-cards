@@ -1,0 +1,27 @@
+.games-card{
+   /* background-color: rgb(205, 205, 205);*/
+    /*box-shadow: 10px 0 10px rgba(2, 2, 2, 0.475) ;*/
+   /* box-shadow: 0 10px 10px rgba(0, 0, 0, 0.49);*/
+      box-shadow: 0 0px 7px 2px  rgba(0, 0, 0, 0.49);
+   
+    width: 70%;
+    padding: 50px 25px;
+    font-size: 24px;
+    margin: 50px; 
+}
+
+.games-card .color-red{
+    color: red;
+}
+.games-card span{
+    background-color: silver;
+    margin-right: 20px;
+    padding:10px  ;
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 10%;
+bo
+}
